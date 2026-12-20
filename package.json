@@ -1,6 +1,6 @@
 {
   "name": "@nictool/validate",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "NicTool Object Validation",
   "type": "module",
   "files": [
@@ -49,13 +49,13 @@
   },
   "homepage": "https://github.com/NicTool/validate#readme",
   "devDependencies": {
-    "eslint": "^10.9.1",
+    "eslint": "^10.17.0",
     "@eslint/js": "^10.0.1",
-    "eslint-config-prettier": "^10.1.8",
-    "globals": "^17.11.0"
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.0"
   },
   "dependencies": {
-    "joi": "^18.2.5",
+    "joi": "^18.3.2",
     "joi-password": "^4.3.0"
   },
   "prettier": {
