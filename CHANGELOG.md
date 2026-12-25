@@ -4,6 +4,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
 ### Unreleased
 
+- delegation: describe delegations as the API returns them; ZONE and ZONERECORD only
+
 ### [1.0.2] - 2026-12-20
 
 - user: PUT accepts current_password (#36)
