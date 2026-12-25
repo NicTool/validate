@@ -4,6 +4,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
 ### Unreleased
 
+- delegation: describe delegations as the API returns them (#38)
+- delegation: POST grants no permission it isn't given (#38)
+
 ### [1.0.2] - 2026-12-20
 
 - user: PUT accepts current_password (#36)
