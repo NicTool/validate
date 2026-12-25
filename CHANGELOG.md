@@ -7,8 +7,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
 ### [1.0.3] - 2026-12-25
 
 - delegation: describe delegations as the API returns them (#38)
-
-- delegation: describe delegations as the API returns them (#38)
 - delegation: POST grants no permission it isn't given (#38)
 
 ### [1.0.2] - 2026-12-20
