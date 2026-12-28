@@ -6,7 +6,9 @@
   "files": [
     "lib",
     "index.js",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "!**/*.test.js",
+    "!lib/test"
   ],
   "main": "index.js",
   "exports": {
