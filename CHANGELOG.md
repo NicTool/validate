@@ -5,6 +5,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
 ### Unreleased
 
 - change(pack): the published package leaves out test files #40
+
 ### [1.0.3] - 2026-12-25
 
 - delegation: describe delegations as the API returns them (#38)
